@@ -1,0 +1,611 @@
+{
+  "name": "Code Babies",
+  "url": "https://codebabies.com",
+  "founder": "John C. Vanden-Heuvel Sr.",
+  "reach": "100,000+ copies sold across 5 languages",
+  "description": "Code Babies is the coding board-book and kids’ book line by John C. Vanden-Heuvel Sr. The nine titles introduce HTML, CSS, JavaScript, web design, web colors, C++, Excel, and Bitcoin with real terms, markup, and concepts.",
+  "bookCount": 10,
+  "books": [
+    {
+      "slug": "html-for-babies",
+      "title": "HTML for Babies",
+      "subtitle": null,
+      "url": "https://codebabies.com/books/html-for-babies/",
+      "year": 2011,
+      "ageRange": "Ages 3–5",
+      "formats": [
+        "Board Book"
+      ],
+      "topic": "HTML markup, letter forms, and the visual patterns of the web",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [],
+      "illustrator": null,
+      "series": [
+        {
+          "name": "Web Design for Babies",
+          "position": 1
+        },
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": false,
+      "kindleComingSoon": false,
+      "cover": "https://codebabies.com/assets/covers/html-for-babies.jpg",
+      "editions": [
+        {
+          "label": "Original Code Babies board book",
+          "publisher": "Code Babies",
+          "year": 2011,
+          "format": "Board Book",
+          "isbn13": "978-0-615-48766-3",
+          "asin": "0615487661",
+          "pages": null,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/0615487661?tag=codebabies-20"
+        },
+        {
+          "label": "Sterling / Union Square Kids board book",
+          "publisher": "Sterling Children’s Books",
+          "year": 2016,
+          "format": "Board Book",
+          "isbn13": "978-1-4549-2155-4",
+          "asin": "1454921552",
+          "pages": 16,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/1454921552?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: original edition",
+          "url": "https://www.amazon.com/dp/0615487661?tag=codebabies-20",
+          "asin": "0615487661",
+          "format": "Board Book",
+          "price": null
+        },
+        {
+          "label": "Amazon: Sterling edition",
+          "url": "https://www.amazon.com/dp/1454921552?tag=codebabies-20",
+          "asin": "1454921552",
+          "format": "Board Book",
+          "price": null
+        }
+      ]
+    },
+    {
+      "slug": "css-for-babies",
+      "title": "CSS for Babies",
+      "subtitle": null,
+      "url": "https://codebabies.com/books/css-for-babies/",
+      "year": 2011,
+      "ageRange": "Ages 3–5",
+      "formats": [
+        "Board Book"
+      ],
+      "topic": "How CSS styles HTML elements, plus visual patterns of a web page",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [],
+      "illustrator": null,
+      "series": [
+        {
+          "name": "Web Design for Babies",
+          "position": 2
+        },
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": false,
+      "kindleComingSoon": false,
+      "cover": "https://codebabies.com/assets/covers/css-for-babies.jpg",
+      "editions": [
+        {
+          "label": "Original Code Babies board book",
+          "publisher": "Code Babies",
+          "year": 2011,
+          "format": "Board Book",
+          "isbn13": "978-0-615-55521-8",
+          "asin": "0615555217",
+          "pages": null,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/0615555217?tag=codebabies-20"
+        },
+        {
+          "label": "Sterling / Union Square Kids board book",
+          "publisher": "Sterling Children’s Books",
+          "year": 2016,
+          "format": "Board Book",
+          "isbn13": "978-1-4549-2156-1",
+          "asin": "1454921560",
+          "pages": 16,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/1454921560?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: original edition",
+          "url": "https://www.amazon.com/dp/0615555217?tag=codebabies-20",
+          "asin": "0615555217",
+          "format": "Board Book",
+          "price": null
+        },
+        {
+          "label": "Amazon: Sterling edition",
+          "url": "https://www.amazon.com/dp/1454921560?tag=codebabies-20",
+          "asin": "1454921560",
+          "format": "Board Book",
+          "price": null
+        }
+      ]
+    },
+    {
+      "slug": "web-design-for-babies-2-0",
+      "title": "Web Design for Babies 2.0",
+      "subtitle": "Geeked Out Lift-the-Flap Edition",
+      "url": "https://codebabies.com/books/web-design-for-babies-2-0/",
+      "year": 2012,
+      "ageRange": "Ages 4–8",
+      "formats": [
+        "Board Book"
+      ],
+      "topic": "HTML, CSS, and JavaScript through lift-the-flap characters",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [],
+      "illustrator": "Cristian Turdera",
+      "series": [
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": false,
+      "kindleComingSoon": false,
+      "cover": "https://codebabies.com/assets/covers/web-design-for-babies-2-0.jpg",
+      "editions": [
+        {
+          "label": "Original Code Babies lift-the-flap board book",
+          "publisher": "Code Babies",
+          "year": 2012,
+          "format": "Board Book",
+          "isbn13": "978-0-9884726-0-0",
+          "asin": "0988472600",
+          "pages": 14,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/0988472600?tag=codebabies-20"
+        },
+        {
+          "label": "Little Bee reissue, titled Web Design for Kids",
+          "publisher": "Little Bee Books",
+          "year": 2016,
+          "format": "Board Book",
+          "isbn13": "978-1-4998-0311-2",
+          "asin": "1499803117",
+          "pages": 14,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/1499803117?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: original edition",
+          "url": "https://www.amazon.com/dp/0988472600?tag=codebabies-20",
+          "asin": "0988472600",
+          "format": "Board Book",
+          "price": null
+        },
+        {
+          "label": "Amazon: Little Bee reissue",
+          "url": "https://www.amazon.com/dp/1499803117?tag=codebabies-20",
+          "asin": "1499803117",
+          "format": "Board Book",
+          "price": null
+        }
+      ]
+    },
+    {
+      "slug": "abcs-of-the-web",
+      "title": "ABCs of the Web",
+      "subtitle": "An alphabet primer for young developers in training",
+      "url": "https://codebabies.com/books/abcs-of-the-web/",
+      "year": 2013,
+      "ageRange": "Ages 4–8",
+      "formats": [
+        "Board Book"
+      ],
+      "topic": "Web vocabulary from Browser and Cookie to Z-index",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [
+        "Andrey Ostrovsky, MD"
+      ],
+      "illustrator": "Tom Holmes",
+      "series": [
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": false,
+      "kindleComingSoon": false,
+      "cover": "https://codebabies.com/assets/covers/abcs-of-the-web.jpg",
+      "editions": [
+        {
+          "label": "Original Code Babies edition",
+          "publisher": "Code Babies",
+          "year": 2013,
+          "format": "Board Book",
+          "isbn13": "978-0-9884726-1-7",
+          "asin": null,
+          "pages": 28,
+          "price": null,
+          "currency": null,
+          "buyUrl": null
+        },
+        {
+          "label": "Little Bee board book",
+          "publisher": "Little Bee Books",
+          "year": 2016,
+          "format": "Board Book",
+          "isbn13": "978-1-4998-0312-9",
+          "asin": "1499803125",
+          "pages": 28,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/1499803125?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: Little Bee edition",
+          "url": "https://www.amazon.com/dp/1499803125?tag=codebabies-20",
+          "asin": "1499803125",
+          "format": "Board Book",
+          "price": null
+        }
+      ]
+    },
+    {
+      "slug": "cpp-for-kids",
+      "title": "C++ for Kids",
+      "subtitle": "A fun and visual introduction to the fundamental programming language.",
+      "url": "https://codebabies.com/books/cpp-for-kids/",
+      "year": 2015,
+      "ageRange": "Ages 7–9",
+      "formats": [
+        "Paperback",
+        "Kindle"
+      ],
+      "topic": "C++ arrays, functions, if statements, and loops",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [
+        "Blaise Vanden-Heuvel"
+      ],
+      "illustrator": "Tom Holmes",
+      "series": [
+        {
+          "name": "Programming Fundamentals for Kids",
+          "position": 1
+        },
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": true,
+      "kindleComingSoon": false,
+      "cover": "https://codebabies.com/assets/covers/cpp-for-kids.jpg",
+      "editions": [
+        {
+          "label": "Code Babies paperback (live KDP)",
+          "publisher": "Code Babies",
+          "year": 2015,
+          "format": "Paperback",
+          "isbn13": "978-0-9884726-2-4",
+          "asin": "0988472627",
+          "pages": 28,
+          "price": "11.99",
+          "currency": "USD",
+          "buyUrl": "https://www.amazon.com/dp/0988472627?tag=codebabies-20"
+        },
+        {
+          "label": "Kindle eBook (live KDP)",
+          "publisher": "Code Babies",
+          "year": 2026,
+          "format": "Kindle",
+          "isbn13": null,
+          "asin": "B0HW9KF4M4",
+          "pages": null,
+          "price": "4.99",
+          "currency": "USD",
+          "buyUrl": "https://www.amazon.com/dp/B0HW9KF4M4?tag=codebabies-20"
+        },
+        {
+          "label": "Sterling / Union Square Kids board book",
+          "publisher": "Sterling Children’s Books",
+          "year": 2016,
+          "format": "Board Book",
+          "isbn13": "978-1-4549-2159-2",
+          "asin": null,
+          "pages": 26,
+          "price": null,
+          "currency": null,
+          "buyUrl": null
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: paperback, $11.99",
+          "url": "https://www.amazon.com/dp/0988472627?tag=codebabies-20",
+          "asin": "0988472627",
+          "format": "Paperback",
+          "price": "11.99"
+        },
+        {
+          "label": "Amazon: Kindle, $4.99",
+          "url": "https://www.amazon.com/dp/B0HW9KF4M4?tag=codebabies-20",
+          "asin": "B0HW9KF4M4",
+          "format": "Kindle",
+          "price": "4.99"
+        }
+      ]
+    },
+    {
+      "slug": "javascript-for-babies",
+      "title": "JavaScript for Babies",
+      "subtitle": null,
+      "url": "https://codebabies.com/books/javascript-for-babies/",
+      "year": 2016,
+      "ageRange": "Ages 3–5",
+      "formats": [
+        "Board Book"
+      ],
+      "topic": "JavaScript variables and events that add function to a web page",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [],
+      "illustrator": null,
+      "series": [
+        {
+          "name": "Web Design for Babies",
+          "position": 3
+        },
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": false,
+      "kindleComingSoon": false,
+      "cover": "https://codebabies.com/assets/covers/javascript-for-babies.jpg",
+      "editions": [
+        {
+          "label": "Sterling / Union Square Kids board book",
+          "publisher": "Sterling Children’s Books",
+          "year": 2016,
+          "format": "Board Book",
+          "isbn13": "978-1-4549-2157-8",
+          "asin": "1454921579",
+          "pages": 16,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/1454921579?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: Sterling edition",
+          "url": "https://www.amazon.com/dp/1454921579?tag=codebabies-20",
+          "asin": "1454921579",
+          "format": "Board Book",
+          "price": null
+        }
+      ]
+    },
+    {
+      "slug": "web-colors",
+      "title": "Web Colors",
+      "subtitle": "A hexadecimal lift-the-flap book",
+      "url": "https://codebabies.com/books/web-colors/",
+      "year": 2016,
+      "ageRange": "Ages 3–5",
+      "formats": [
+        "Board Book"
+      ],
+      "topic": "Web-safe colors and hexadecimal color values",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [],
+      "illustrator": "Tom Holmes",
+      "series": [
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": false,
+      "kindleComingSoon": false,
+      "cover": "https://codebabies.com/assets/covers/web-colors.jpg",
+      "editions": [
+        {
+          "label": "Sterling / Union Square Kids lift-the-flap board book",
+          "publisher": "Sterling Children’s Books",
+          "year": 2016,
+          "format": "Board Book",
+          "isbn13": "978-1-4549-2158-5",
+          "asin": "1454921587",
+          "pages": 12,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/1454921587?tag=codebabies-20"
+        },
+        {
+          "label": "UK edition, titled Web Colours",
+          "publisher": "Bonnier Books Ltd",
+          "year": 2016,
+          "format": "Board Book",
+          "isbn13": "978-1-78342-193-0",
+          "asin": "1783421932",
+          "pages": null,
+          "price": null,
+          "currency": null,
+          "buyUrl": "https://www.amazon.com/dp/1783421932?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: US edition",
+          "url": "https://www.amazon.com/dp/1454921587?tag=codebabies-20",
+          "asin": "1454921587",
+          "format": "Board Book",
+          "price": null
+        }
+      ]
+    },
+    {
+      "slug": "excel-for-kids",
+      "title": "Excel for Kids",
+      "subtitle": "A fun and visual introduction to the fundamental spreadsheet application.",
+      "url": "https://codebabies.com/books/excel-for-kids/",
+      "year": 2017,
+      "ageRange": "Kindergarten through college",
+      "formats": [
+        "Paperback"
+      ],
+      "topic": "Excel cells, worksheets, field names, formulas, and IF functions",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [
+        "Nichel James"
+      ],
+      "illustrator": "Tom Holmes",
+      "series": [
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": true,
+      "kindleComingSoon": false,
+      "cover": "https://codebabies.com/assets/covers/excel-for-kids.jpg",
+      "editions": [
+        {
+          "label": "Code Babies paperback (live KDP)",
+          "publisher": "Code Babies",
+          "year": 2017,
+          "format": "Paperback",
+          "isbn13": "978-0-9884726-5-5",
+          "asin": "0988472651",
+          "pages": null,
+          "price": "11.99",
+          "currency": "USD",
+          "buyUrl": "https://www.amazon.com/dp/0988472651?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: paperback, $11.99",
+          "url": "https://www.amazon.com/dp/0988472651?tag=codebabies-20",
+          "asin": "0988472651",
+          "format": "Paperback",
+          "price": "11.99"
+        }
+      ]
+    },
+    {
+      "slug": "bitcoin-for-babies",
+      "title": "Bitcoin for Babies",
+      "subtitle": "Teach adults about the Blockchain!",
+      "url": "https://codebabies.com/books/bitcoin-for-babies/",
+      "year": 2018,
+      "ageRange": "Adults",
+      "formats": [
+        "Paperback"
+      ],
+      "topic": "Bitcoin wallets, mining, and how the blockchain stays secure",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [],
+      "illustrator": "Tom Holmes",
+      "series": [
+        {
+          "name": "Crypto for Babies",
+          "position": 1
+        }
+      ],
+      "inPrintKdp": true,
+      "kindleComingSoon": true,
+      "cover": "https://codebabies.com/assets/covers/bitcoin-for-babies.jpg",
+      "editions": [
+        {
+          "label": "Code Babies paperback (live KDP)",
+          "publisher": "Code Babies",
+          "year": 2018,
+          "format": "Paperback",
+          "isbn13": "978-0-9884726-7-9",
+          "asin": "0988472678",
+          "pages": 29,
+          "price": "11.99",
+          "currency": "USD",
+          "buyUrl": "https://www.amazon.com/dp/0988472678?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: paperback, $11.99",
+          "url": "https://www.amazon.com/dp/0988472678?tag=codebabies-20",
+          "asin": "0988472678",
+          "format": "Paperback",
+          "price": "11.99"
+        }
+      ]
+    },
+    {
+      "slug": "code-mazes-and-color-by-hex",
+      "title": "Code Mazes & Color-by-Hex",
+      "subtitle": "A Coding Coloring & Logic Puzzle Book for Kids",
+      "url": "https://codebabies.com/books/code-mazes-and-color-by-hex/",
+      "year": 2026,
+      "ageRange": "Ages 4–8",
+      "formats": [
+        "Paperback"
+      ],
+      "topic": "Coding mazes, color-by-hex pictures, loops, and debugging puzzles for kids",
+      "author": "John C. Vanden-Heuvel Sr.",
+      "coAuthors": [],
+      "illustrator": null,
+      "series": [
+        {
+          "name": "Code Babies Activity Books",
+          "position": 1
+        },
+        {
+          "name": "Code Babies"
+        }
+      ],
+      "inPrintKdp": true,
+      "kindleComingSoon": false,
+      "status": "live",
+      "cover": "https://codebabies.com/assets/covers/code-mazes-book1.jpg",
+      "editions": [
+        {
+          "label": "Code Babies paperback (live KDP)",
+          "publisher": "Independently published",
+          "year": 2026,
+          "format": "Paperback",
+          "isbn13": "979-8155411789",
+          "asin": "B0HX5S2F4P",
+          "pages": 86,
+          "price": "12.99",
+          "currency": "USD",
+          "buyUrl": "https://www.amazon.com/dp/B0HX5S2F4P?tag=codebabies-20"
+        }
+      ],
+      "buyLinks": [
+        {
+          "label": "Amazon: paperback, $12.99",
+          "url": "https://www.amazon.com/dp/B0HX5S2F4P?tag=codebabies-20",
+          "asin": "B0HX5S2F4P",
+          "format": "Paperback",
+          "price": "12.99"
+        }
+      ]
+    }
+  ]
+}

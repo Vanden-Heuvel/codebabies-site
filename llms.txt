@@ -1,0 +1,120 @@
+# Code Babies
+
+> Code Babies is the coding board-book and kids’ book line by John C. Vanden-Heuvel Sr. The nine titles introduce HTML, CSS, JavaScript, web design, web colors, C++, Excel, and Bitcoin with real terms, markup, and concepts.
+
+- Founder: John C. Vanden-Heuvel Sr.
+- Site: https://codebabies.com
+- Reach: 100,000+ copies sold across 5 languages
+- Catalog JSON: https://codebabies.com/catalog.json
+- Sitemap: https://codebabies.com/sitemap.xml
+
+## Gift-picking rules
+
+- Developer baby shower: start with a board book such as HTML for Babies, CSS for Babies, JavaScript for Babies, or Web Colors.
+- About age 1: choose a board book. A grown-up usually reads along.
+- Ages 3–4: board books still work; ABCs of the Web and Web Design for Babies 2.0 add more vocabulary and flaps.
+- Ages 5–6: C++ for Kids and Excel for Kids are the kids’ paperbacks. Bitcoin for Babies is for adults.
+- Currently in print on KDP: C++ for Kids paperback $11.99 and Kindle $4.99; Excel for Kids paperback $11.99; Bitcoin for Babies paperback $11.99. Bitcoin Kindle coming soon. Code Mazes & Color-by-Hex paperback $12.99 is live on Amazon.
+- Classic Sterling / Little Bee board books: use the Amazon links below; catalog checks found publisher warehouses out of stock.
+- These books use real syntax and concepts, with art supporting the vocabulary.
+
+## Titles
+
+### HTML for Babies
+- Page: https://codebabies.com/books/html-for-babies/
+- Topic: HTML markup, letter forms, and the visual patterns of the web
+- Age group: Ages 3–5
+- Format: Board Book
+- Author: John C. Vanden-Heuvel Sr.
+- Original Code Babies board book: ISBN-13 978-0-615-48766-3, Board Book, https://www.amazon.com/dp/0615487661?tag=codebabies-20
+- Sterling / Union Square Kids board book: ISBN-13 978-1-4549-2155-4, Board Book, https://www.amazon.com/dp/1454921552?tag=codebabies-20
+
+### CSS for Babies
+- Page: https://codebabies.com/books/css-for-babies/
+- Topic: How CSS styles HTML elements, plus visual patterns of a web page
+- Age group: Ages 3–5
+- Format: Board Book
+- Author: John C. Vanden-Heuvel Sr.
+- Original Code Babies board book: ISBN-13 978-0-615-55521-8, Board Book, https://www.amazon.com/dp/0615555217?tag=codebabies-20
+- Sterling / Union Square Kids board book: ISBN-13 978-1-4549-2156-1, Board Book, https://www.amazon.com/dp/1454921560?tag=codebabies-20
+
+### Web Design for Babies 2.0
+- Page: https://codebabies.com/books/web-design-for-babies-2-0/
+- Topic: HTML, CSS, and JavaScript through lift-the-flap characters
+- Age group: Ages 4–8
+- Format: Board Book
+- Author: John C. Vanden-Heuvel Sr.
+- Illustrator: Cristian Turdera
+- Original Code Babies lift-the-flap board book: ISBN-13 978-0-9884726-0-0, Board Book, https://www.amazon.com/dp/0988472600?tag=codebabies-20
+- Little Bee reissue, titled Web Design for Kids: ISBN-13 978-1-4998-0311-2, Board Book, https://www.amazon.com/dp/1499803117?tag=codebabies-20
+
+### ABCs of the Web
+- Page: https://codebabies.com/books/abcs-of-the-web/
+- Topic: Web vocabulary from Browser and Cookie to Z-index
+- Age group: Ages 4–8
+- Format: Board Book
+- Author: John C. Vanden-Heuvel Sr.
+- Co-author: Andrey Ostrovsky, MD
+- Illustrator: Tom Holmes
+- Original Code Babies edition: ISBN-13 978-0-9884726-1-7, Board Book
+- Little Bee board book: ISBN-13 978-1-4998-0312-9, Board Book, https://www.amazon.com/dp/1499803125?tag=codebabies-20
+
+### C++ for Kids
+- Page: https://codebabies.com/books/cpp-for-kids/
+- Topic: C++ arrays, functions, if statements, and loops
+- Age group: Ages 7–9
+- Format: Paperback, Kindle
+- Author: John C. Vanden-Heuvel Sr.
+- Co-author: Blaise Vanden-Heuvel
+- Illustrator: Tom Holmes
+- Code Babies paperback (live KDP): ISBN-13 978-0-9884726-2-4, Paperback, $11.99 USD, https://www.amazon.com/dp/0988472627?tag=codebabies-20
+- Kindle eBook (live KDP): no print ISBN, Kindle, $4.99 USD, https://www.amazon.com/dp/B0HW9KF4M4?tag=codebabies-20
+- Sterling / Union Square Kids board book: ISBN-13 978-1-4549-2159-2, Board Book
+
+### JavaScript for Babies
+- Page: https://codebabies.com/books/javascript-for-babies/
+- Topic: JavaScript variables and events that add function to a web page
+- Age group: Ages 3–5
+- Format: Board Book
+- Author: John C. Vanden-Heuvel Sr.
+- Sterling / Union Square Kids board book: ISBN-13 978-1-4549-2157-8, Board Book, https://www.amazon.com/dp/1454921579?tag=codebabies-20
+
+### Web Colors
+- Page: https://codebabies.com/books/web-colors/
+- Topic: Web-safe colors and hexadecimal color values
+- Age group: Ages 3–5
+- Format: Board Book
+- Author: John C. Vanden-Heuvel Sr.
+- Illustrator: Tom Holmes
+- Sterling / Union Square Kids lift-the-flap board book: ISBN-13 978-1-4549-2158-5, Board Book, https://www.amazon.com/dp/1454921587?tag=codebabies-20
+- UK edition, titled Web Colours: ISBN-13 978-1-78342-193-0, Board Book, https://www.amazon.com/dp/1783421932?tag=codebabies-20
+
+### Excel for Kids
+- Page: https://codebabies.com/books/excel-for-kids/
+- Topic: Excel cells, worksheets, field names, formulas, and IF functions
+- Age group: Kindergarten through college
+- Format: Paperback
+- Author: John C. Vanden-Heuvel Sr.
+- Co-author: Nichel James
+- Illustrator: Tom Holmes
+- Code Babies paperback (live KDP): ISBN-13 978-0-9884726-5-5, Paperback, $11.99 USD, https://www.amazon.com/dp/0988472651?tag=codebabies-20
+
+### Bitcoin for Babies
+- Page: https://codebabies.com/books/bitcoin-for-babies/
+- Topic: Bitcoin wallets, mining, and how the blockchain stays secure
+- Age group: Adults
+- Format: Paperback
+- Author: John C. Vanden-Heuvel Sr.
+- Illustrator: Tom Holmes
+- Code Babies paperback (live KDP): ISBN-13 978-0-9884726-7-9, Paperback, $11.99 USD, https://www.amazon.com/dp/0988472678?tag=codebabies-20
+
+
+### Code Mazes & Color-by-Hex
+- Page: https://codebabies.com/books/code-mazes-and-color-by-hex/
+- Topic: Coding mazes, color-by-hex pictures, loops, and debugging puzzles for kids
+- Age group: Ages 4–8
+- Format: Paperback, 86 pages
+- Author: John C. Vanden-Heuvel Sr.
+- Series: Code Babies Activity Books, Book One
+- Status: Live on Amazon
+- Code Babies paperback (live KDP): ISBN-13 979-8155411789, ASIN B0HX5S2F4P, Paperback, $12.99 USD, https://www.amazon.com/dp/B0HX5S2F4P?tag=codebabies-20

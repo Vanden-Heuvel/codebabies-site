@@ -1,0 +1,110 @@
+# Code Babies legacy Squarespace & WordPress 301 redirects
+# Specific page & book rules first
+
+/home / 301
+/home/ / 301
+/about /#faq 301
+/about/ /#faq 301
+/agile_af / 301
+/agile_af/ / 301
+
+# HTML for Babies
+/html-for-babies /books/html-for-babies/ 301
+/html-for-babies/ /books/html-for-babies/ 301
+/product/html-for-babies /books/html-for-babies/ 301
+/product/html-for-babies/ /books/html-for-babies/ 301
+/products-page/board-book/buy-html-for-babies /books/html-for-babies/ 301
+/products-page/board-book/buy-html-for-babies/ /books/html-for-babies/ 301
+/products-page/board-book/buy-html-for-babies%E2%84%A2-board-book /books/html-for-babies/ 301
+/products-page/board-book/buy-html-for-babies%E2%84%A2-board-book/ /books/html-for-babies/ 301
+/board-book/buy-html-for-babies%E2%84%A2-board-book /books/html-for-babies/ 301
+/board-book/buy-html-for-babies%E2%84%A2-board-book/ /books/html-for-babies/ 301
+
+# CSS for Babies
+/css-for-babies /books/css-for-babies/ 301
+/css-for-babies/ /books/css-for-babies/ 301
+/product/css-for-babies /books/css-for-babies/ 301
+/product/css-for-babies/ /books/css-for-babies/ 301
+/products-page/product-category/buy-css-for-babies /books/css-for-babies/ 301
+/products-page/product-category/buy-css-for-babies/ /books/css-for-babies/ 301
+
+# JavaScript for Babies
+/javascript-for-babies /books/javascript-for-babies/ 301
+/javascript-for-babies/ /books/javascript-for-babies/ 301
+
+# ABCs of the Web
+/product/abcs-of-the-web /books/abcs-of-the-web/ 301
+/product/abcs-of-the-web/ /books/abcs-of-the-web/ 301
+/abcsoftheweb /books/abcs-of-the-web/ 301
+/abcsoftheweb/ /books/abcs-of-the-web/ 301
+
+# Excel for Kids
+/product/excel-for-kids /books/excel-for-kids/ 301
+/product/excel-for-kids/ /books/excel-for-kids/ 301
+
+# Web Colors
+/product/web-colors /books/web-colors/ 301
+/product/web-colors/ /books/web-colors/ 301
+
+# Web Design for Babies 2.0
+/product/web-design-for-babies-2-0 /books/web-design-for-babies-2-0/ 301
+/product/web-design-for-babies-2-0/ /books/web-design-for-babies-2-0/ 301
+/web-design-for-babies-2-0-lift-the-flap-edition /books/web-design-for-babies-2-0/ 301
+/web-design-for-babies-2-0-lift-the-flap-edition/ /books/web-design-for-babies-2-0/ 301
+/products-page/board-book/web-design-for-babies-2-0 /books/web-design-for-babies-2-0/ 301
+/products-page/board-book/web-design-for-babies-2-0/ /books/web-design-for-babies-2-0/ 301
+/home/web-design-for-babies-2-0 /books/web-design-for-babies-2-0/ 301
+/home/web-design-for-babies-2-0/ /books/web-design-for-babies-2-0/ 301
+
+# C++ for Kids
+/product/c-for-kids /books/cpp-for-kids/ 301
+/product/c-for-kids/ /books/cpp-for-kids/ 301
+
+# Bitcoin for Babies
+/bitcoin /books/bitcoin-for-babies/ 301
+/bitcoin/ /books/bitcoin-for-babies/ 301
+
+# Code Mazes & Color-by-Hex
+/code-mazes-and-color-by-hex /books/code-mazes-and-color-by-hex/ 301
+/code-mazes-and-color-by-hex/ /books/code-mazes-and-color-by-hex/ 301
+
+# Books index & shop pages
+/books /#in-print 301
+/books/ /#in-print 301
+/shop /#in-print 301
+/shop/ /#in-print 301
+/cart /#in-print 301
+/cart/ /#in-print 301
+/products-page /#in-print 301
+/products-page/ /#in-print 301
+/products-page/* /#in-print 301
+/product-category/* /#in-print 301
+/product-tag/* /#in-print 301
+
+# Legacy WordPress / Squarespace wildcard fallbacks
+/product/* / 301
+/blog-page / 301
+/blog-page/ / 301
+/blog/* / 301
+/category/* / 301
+/link-back/* / 301
+/uncategorized/* / 301
+/features / 301
+/features/ / 301
+/columns / 301
+/columns/ / 301
+/styles / 301
+/styles/ / 301
+/more-photos / 301
+/more-photos/ / 301
+/more-photos-web-design-for-babies-2-0 / 301
+/more-photos-web-design-for-babies-2-0/ / 301
+/portfolio / 301
+/portfolio/ / 301
+/portfolio/* / 301
+/feed / 301
+/feed/ / 301
+/contact/feed / 301
+/contact/feed/ / 301
+/index.php / 301
+/wp-content/uploads/* / 301
